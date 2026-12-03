@@ -20,7 +20,7 @@
             },
             "detail": "https://api.basisregisters.vlaanderen.be/v2/gebouwen/6",
 
-            "status":
+            "gebouwstatus":
             {
                 "@id": "https://data.vlaanderen.be/id/concept/gebouwstatus/gehistoreerd",
                 "@type": "Concept",
@@ -45,7 +45,7 @@
             },
             "detail": "https://api.basisregisters.vlaanderen.be/v2/gebouwen/7",
 
-            "status":
+            "gebouwstatus":
             {
                 "@id": "https://data.vlaanderen.be/id/concept/gebouwstatus/gehistoreerd",
                 "@type": "Concept",

@@ -36,7 +36,7 @@
 
 
     },
-    "status":{
+    "gebouwstatus":{
         "@id":"https://data.vlaanderen.be/id/concept/gebouwstatus/gerealiseerd",
         "@type": "Concept",
         "code": "gerealiseerd",
@@ -47,7 +47,7 @@
             "@type":"Gebouweenheid",
             "@id": "https://data.vlaanderen.be/id/gebouweenheid/1",
             "objectId": "1",
-            "status": {
+            "gebouweenheidstatus": {
                 "@id":"https://data.vlaanderen.be/id/concept/gebouweenheidstatus/gerealiseerd",
                 "@type": "Concept",
                 "code": "gerealiseerd",
@@ -59,7 +59,7 @@
             "@type":"Gebouweenheid",
             "@id": "https://data.vlaanderen.be/id/gebouweenheid/2",
             "objectId": "2",
-            "status": {
+            "gebouweenheidstatus": {
                 "@id":"https://data.vlaanderen.be/id/concept/gebouweenheidstatus/gerealiseerd",
                 "@type": "Concept",
                 "code": "gerealiseerd",

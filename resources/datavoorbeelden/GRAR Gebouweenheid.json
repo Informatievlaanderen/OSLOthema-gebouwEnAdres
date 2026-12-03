@@ -35,7 +35,7 @@
                 }
             }
         },
-        "status": {
+        "gebouweenheidstatus": {
             "@id": "https://data.vlaanderen.be/id/concept/gebouweenheidstatus/gerealiseerd",
             "@type": "Concept",
             "code": "gerealiseerd",
